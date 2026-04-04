@@ -1,0 +1,274 @@
+.payout-dashboard-container {
+  padding: 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+.payout-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 40px;
+  background: rgba(255, 255, 255, 0.02);
+  padding: 32px;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+}
+
+.worker-info-panel h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+  background: linear-gradient(135deg, #fff 0%, var(--text-muted) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.worker-meta {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.policy-badge-premium {
+  background: rgba(124, 58, 237, 0.1);
+  color: var(--accent);
+  padding: 12px 24px;
+  border-radius: 12px;
+  border: 1px solid rgba(124, 58, 237, 0.2);
+  text-align: right;
+}
+
+.policy-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.policy-name {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+/* 3 Column Grid */
+.payout-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+@media (max-width: 1100px) {
+  .payout-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .payout-grid { grid-template-columns: 1fr; }
+}
+
+/* Card Styling */
+.payout-card {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 24px;
+  padding: 32px;
+  backdrop-filter: blur(30px);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-icon-header {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.card-title-lg {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 24px;
+}
+
+/* Rule Items */
+.rule-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 16px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.02);
+}
+
+.rule-metric {
+  font-size: 14px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.rule-payout {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--accent-success);
+}
+
+.rule-limit {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-style: italic;
+  display: block;
+  margin-top: 4px;
+}
+
+/* Live Weather Highlights */
+.live-weather-main {
+  text-align: center;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.weather-temp-hero {
+  font-size: 56px;
+  font-weight: 900;
+  color: #fff;
+  line-height: 1;
+}
+
+.weather-desc-hero {
+  font-size: 18px;
+  color: var(--text-muted);
+  margin-top: 12px;
+}
+
+.trigger-status-box {
+  margin-top: 24px;
+  padding: 16px;
+  border-radius: 16px;
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.status-monitoring { background: rgba(16, 185, 129, 0.1); color: var(--accent-success); }
+.status-triggered { background: rgba(59, 130, 246, 0.1); color: #3b82f6; animation: glow-blue 2s infinite; }
+.status-heat { background: rgba(249, 115, 22, 0.1); color: #f97316; }
+
+@keyframes glow-blue {
+  0% { box-shadow: 0 0 5px rgba(59, 130, 246, 0.2); }
+  50% { box-shadow: 0 0 20px rgba(59, 130, 246, 0.5); }
+  100% { box-shadow: 0 0 5px rgba(59, 130, 246, 0.2); }
+}
+
+/* Table Management */
+.history-section {
+  margin-top: 40px;
+  background: rgba(255, 255, 255, 0.015);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 24px;
+  padding: 32px;
+}
+
+.history-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.payout-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.payout-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.payout-table th {
+  text-align: left;
+  padding: 16px;
+  color: var(--text-muted);
+  font-size: 13px;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.payout-table td {
+  padding: 18px 16px;
+  color: #fff;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.status-badge-paid {
+  padding: 6px 14px;
+  border-radius: 8px;
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--accent-success);
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-block;
+}
+
+/* Monthly Summary Progress */
+.monthly-summary-card {
+  grid-column: span 3;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px;
+}
+
+@media (max-width: 900px) {
+  .monthly-summary-card { grid-template-columns: 1fr; }
+}
+
+.summary-metric {
+  text-align: center;
+}
+
+.summary-val {
+  font-size: 36px;
+  font-weight: 800;
+  color: #fff;
+}
+
+.summary-label {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.payout-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 40px;
+}
+
+.btn-payout {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-payout:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
